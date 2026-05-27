@@ -1,0 +1,20 @@
+{
+  "result": "success",
+  "time_last_update_utc": "Wed, 27 May 2026 00:00:01 +0000",
+  "time_next_update_utc": "Thu, 28 May 2026 00:00:01 +0000",
+  "base_code": "XPF",
+  "conversion_rates": {
+    "AUD": 0.0136,
+    "NZD": 0.01669,
+    "CAD": 0.01346,
+    "USD": 0.009748,
+    "FJD": 0.02142,
+    "SGD": 0.01245,
+    "THB": 0.3183,
+    "CHF": 0.007656,
+    "EUR": 0.00838,
+    "GBP": 0.007244,
+    "JPY": 1.5521,
+    "VUV": 1.1503
+  }
+}
